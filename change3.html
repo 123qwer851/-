@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>健康知识宣传 - 校园红十字会</title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+		<link rel="stylesheet" href="css/3.css" />
+	</head>
+	<body>
+		<!-- 头部导航 -->
+		<header>
+			<div class="container">
+				<div class="header-content">
+					<div class="logo">
+						<img src="img/1.png" alt="红十字会标志">
+						<h1>健康知识宣传</h1>
+					</div>
+
+					<nav>
+						<ul>
+							<li><a href="#categories">健康分类</a></li>
+							<li><a href="#knowledge">健康知识</a></li>
+							<li><a href="#tips">健康小贴士</a></li>
+							<li><a href="index.html" class="btn">返回首页</a></li>
+						</ul>
+					</nav>
+				</div>
+			</div>
+		</header>
+
+		<!-- 返回首页按钮 -->
+		<div class="back-home">
+			<a href="index.html" class="back-home-btn" title="返回首页">
+				<i class="fas fa-home"></i>
+			</a>
+		</div>
+
+		<!-- 英雄区域 -->
+		<section class="hero">
+			<div class="container">
+				<div class="hero-content">
+					<h1>健康知识宣传</h1>
+					<p>学习健康知识，养成良好习惯，预防疾病发生，享受健康生活</p>
+					<a href="#categories" class="btn">了解更多</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- 健康知识分类 -->
+		<section id="categories" class="health-categories">
+			<div class="container">
+				<div class="section-title">
+					<h2>健康知识分类</h2>
+				</div>
+				<div class="categories-grid">
+					<div class="category-card infectious">
+						<div class="category-icon">
+							<i class="fas fa-virus"></i>
+						</div>
+						<h3>传染病预防</h3>
+						<p>了解常见传染病的预防措施，保护自己和他人</p>
+					</div>
+
+					<div class="category-card mental">
+						<div class="category-icon">
+							<i class="fas fa-brain"></i>
+						</div>
+						<h3>心理健康</h3>
+						<p>关注心理健康，学会压力管理和情绪调节</p>
+					</div>
+
+					<div class="category-card lifestyle">
+						<div class="category-icon">
+							<i class="fas fa-apple-alt"></i>
+						</div>
+						<h3>健康生活方式</h3>
+						<p>养成良好生活习惯，预防慢性疾病</p>
+					</div>
+
+					<div class="category-card first-aid">
+						<div class="category-icon">
+							<i class="fas fa-first-aid"></i>
+						</div>
+						<h3>急救知识</h3>
+						<p>掌握基本急救技能，关键时刻挽救生命</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 健康知识详情 -->
+		<section id="knowledge" class="health-knowledge">
+			<div class="container">
+				<div class="section-title">
+					<h2>健康知识详情</h2>
+				</div>
+
+				<div class="knowledge-tabs">
+					<button class="tab-btn active" data-tab="infectious">传染病预防</button>
+					<button class="tab-btn" data-tab="mental">心理健康</button>
+					<button class="tab-btn" data-tab="lifestyle">健康生活方式</button>
+					<button class="tab-btn" data-tab="firstaid">急救知识</button>
+				</div>
+
+				<div class="tab-content active" id="infectious-tab">
+					<div class="knowledge-item">
+						<h3><i class="fas fa-lungs-virus"></i> 呼吸道传染病预防</h3>
+						<ul>
+							<li>勤洗手，使用肥皂和流动水洗手至少20秒</li>
+							<li>咳嗽或打喷嚏时用纸巾或肘部遮挡口鼻</li>
+							<li>在人群密集场所佩戴口罩</li>
+							<li>保持室内通风，每天开窗2-3次，每次30分钟</li>
+							<li>避免接触有呼吸道症状的患者</li>
+						</ul>
+					</div>
+
+					<div class="knowledge-item">
+						<h3><i class="fas fa-hand-holding-water"></i> 消化道传染病预防</h3>
+						<ul>
+							<li>注意饮食卫生，不吃生冷、不洁食物</li>
+							<li>饮用开水或经过消毒的水</li>
+							<li>饭前便后要洗手</li>
+							<li>生熟食品分开处理和存放</li>
+							<li>定期对餐具进行消毒</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="tab-content" id="mental-tab">
+					<div class="knowledge-item">
+						<h3><i class="fas fa-smile"></i> 压力管理</h3>
+						<ul>
+							<li>合理安排时间，避免过度劳累</li>
+							<li>学习放松技巧，如深呼吸、冥想</li>
+							<li>保持规律的运动习惯</li>
+							<li>与家人朋友分享感受，寻求支持</li>
+							<li>培养兴趣爱好，丰富生活</li>
+						</ul>
+					</div>
+
+					<div class="knowledge-item">
+						<h3><i class="fas fa-bed"></i> 改善睡眠质量</h3>
+						<ul>
+							<li>保持规律的作息时间</li>
+							<li>睡前避免使用电子设备</li>
+							<li>创造舒适的睡眠环境</li>
+							<li>避免睡前摄入咖啡因</li>
+							<li>进行适度的日间运动</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="tab-content" id="lifestyle-tab">
+					<div class="knowledge-item">
+						<h3><i class="fas fa-utensils"></i> 均衡饮食</h3>
+						<ul>
+							<li>食物多样化，保证营养均衡</li>
+							<li>多吃蔬菜水果，保证膳食纤维摄入</li>
+							<li>控制盐、糖、油的摄入量</li>
+							<li>适量摄入优质蛋白质</li>
+							<li>保持适量饮水，每天1.5-2升</li>
+						</ul>
+					</div>
+
+					<div class="knowledge-item">
+						<h3><i class="fas fa-running"></i> 适量运动</h3>
+						<ul>
+							<li>每周至少进行150分钟中等强度有氧运动</li>
+							<li>选择适合自己的运动方式</li>
+							<li>运动前做好热身，运动后做好拉伸</li>
+							<li>循序渐进，避免运动损伤</li>
+							<li>将运动融入日常生活</li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="tab-content" id="firstaid-tab">
+					<div class="knowledge-item">
+						<h3><i class="fas fa-heartbeat"></i> 心肺复苏(CPR)</h3>
+						<ul>
+							<li>确认现场安全，检查患者反应</li>
+							<li>呼叫急救电话，获取AED</li>
+							<li>进行胸外按压：每分钟100-120次</li>
+							<li>按压深度：成人5-6厘米</li>
+							<li>配合人工呼吸（如受过培训）</li>
+						</ul>
+					</div>
+
+					<div class="knowledge-item">
+						<h3><i class="fas fa-band-aid"></i> 创伤处理</h3>
+						<ul>
+							<li>轻微擦伤：清洁伤口，消毒包扎</li>
+							<li>出血伤口：直接压迫止血</li>
+							<li>骨折：固定伤处，避免移动</li>
+							<li>烧伤：用流动冷水冲洗至少10分钟</li>
+							<li>异物入眼：不要揉眼，用清水冲洗</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 健康小贴士 -->
+		<section id="tips" class="health-tips">
+			<div class="container">
+				<div class="section-title">
+					<h2>健康小贴士</h2>
+				</div>
+				<div class="tips-grid">
+					<div class="tip-card">
+						<div class="tip-icon">
+							<i class="fas fa-hand-sparkles"></i>
+						</div>
+						<h3>勤洗手</h3>
+						<p>使用肥皂和流动水洗手，是预防疾病最简单有效的方法</p>
+					</div>
+
+					<div class="tip-card">
+						<div class="tip-icon">
+							<i class="fas fa-apple-alt"></i>
+						</div>
+						<h3>均衡饮食</h3>
+						<p>每天摄入多种食物，保证营养均衡，增强免疫力</p>
+					</div>
+
+					<div class="tip-card">
+						<div class="tip-icon">
+							<i class="fas fa-bed"></i>
+						</div>
+						<h3>充足睡眠</h3>
+						<p>成人每天应保证7-9小时高质量睡眠，有助于身体恢复</p>
+					</div>
+
+					<div class="tip-card">
+						<div class="tip-icon">
+							<i class="fas fa-running"></i>
+						</div>
+						<h3>适度运动</h3>
+						<p>每周至少150分钟中等强度运动，保持身体健康</p>
+					</div>
+
+					<div class="tip-card">
+						<div class="tip-icon">
+							<i class="fas fa-smile"></i>
+						</div>
+						<h3>保持乐观</h3>
+						<p>积极心态有助于增强免疫力，促进身心健康</p>
+					</div>
+
+					<div class="tip-card">
+						<div class="tip-icon">
+							<i class="fas fa-users"></i>
+						</div>
+						<h3>社交互动</h3>
+						<p>保持良好的人际关系，有助于心理健康</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- 页脚 -->
+		<footer>
+			<div class="container">
+				<div class="footer-content">
+					<div class="footer-section">
+						<h3>关于我们</h3>
+						<p>校园红十字会健康知识宣传团队致力于提升<br />全校师生的健康素养，传播科学健康知识，<br />营造健康校园环境。</p>
+					</div>
+					<div class="footer-section">
+						<h3>快速链接</h3>
+						<a href="#categories">健康分类</a>
+						<a href="#knowledge">健康知识</a>
+						<a href="#tips">健康小贴士</a>
+						<a href="index.html">返回首页</a>
+					</div>
+					<div class="footer-section">
+						<h3>联系我们</h3>
+						<p><i class="fas fa-map-marker-alt"></i> 学生活动中心三楼</p>
+						<p><i class="fas fa-phone"></i> 0123-456789</p>
+						<p><i class="fas fa-envelope"></i> health@school.edu</p>
+						<div class="social-links">
+							<a href="#"><i class="fab fa-weixin"></i></a>
+							<a href="#"><i class="fab fa-weibo"></i></a>
+							<a href="#"><i class="fab fa-qq"></i></a>
+						</div>
+					</div>
+				</div>
+				<div class="copyright">
+					<p>&copy; 2025 校园红十字会健康知识宣传 版权所有</p>
+				</div>
+			</div>
+		</footer>
+
+		<script>
+			// 标签切换功能
+			document.addEventListener('DOMContentLoaded', function() {
+				const tabBtns = document.querySelectorAll('.tab-btn');
+				const tabContents = document.querySelectorAll('.tab-content');
+
+				tabBtns.forEach(btn => {
+					btn.addEventListener('click', function() {
+						// 移除所有active类
+						tabBtns.forEach(b => b.classList.remove('active'));
+						tabContents.forEach(c => c.classList.remove('active'));
+
+						// 添加active类到当前按钮
+						this.classList.add('active');
+
+						// 显示对应的内容
+						const tabId = this.getAttribute('data-tab');
+						document.getElementById(`${tabId}-tab`).classList.add('active');
+					});
+				});
+
+				// 平滑滚动到锚点
+				document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+					anchor.addEventListener('click', function(e) {
+						e.preventDefault();
+						const targetId = this.getAttribute('href');
+						if (targetId === '#') return;
+
+						const targetElement = document.querySelector(targetId);
+						if (targetElement) {
+							window.scrollTo({
+								top: targetElement.offsetTop - 100,
+								behavior: 'smooth'
+							});
+						}
+					});
+				});
+
+				// 显示/隐藏返回首页按钮
+				window.addEventListener('scroll', function() {
+					const backHomeBtn = document.querySelector('.back-home');
+					if (window.scrollY > 300) {
+						backHomeBtn.style.opacity = '1';
+						backHomeBtn.style.visibility = 'visible';
+					} else {
+						backHomeBtn.style.opacity = '0';
+						backHomeBtn.style.visibility = 'hidden';
+					}
+				});
+
+				// 初始化返回首页按钮状态
+				document.querySelector('.back-home').style.opacity = '0';
+				document.querySelector('.back-home').style.visibility = 'hidden';
+				document.querySelector('.back-home').style.transition = 'all 0.3s ease';
+			});
+		</script>
+	</body>
+</html>

@@ -1,0 +1,465 @@
+    /* 全局样式 */
+    * {
+    	margin: 0;
+    	padding: 0;
+    	box-sizing: border-box;
+    	font-family: 'Microsoft YaHei', sans-serif;
+    }
+
+    :root {
+    	--primary-color: #e60000;
+    	--secondary-color: #0055a4;
+    	--accent-color: #ffcc00;
+    	--text-color: #333;
+    	--light-gray: #f5f5f5;
+    	--white: #ffffff;
+    	--shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    html {
+    	scroll-behavior: smooth;
+    }
+
+    body {
+    	color: var(--text-color);
+    	line-height: 1.6;
+    }
+
+    .container {
+    	width: 90%;
+    	max-width: 1200px;
+    	margin: 0 auto;
+    }
+
+    .btn {
+    	display: inline-block;
+    	background-color: red;
+    	;
+    	color: white;
+    	padding: 10px 20px;
+    	border-radius: 4px;
+    	text-decoration: none;
+    	font-weight: bold;
+    	transition: all 0.3s ease;
+    	border: none;
+    	cursor: pointer;
+    }
+
+    .btn:hover {
+    	background-color: #c40000;
+    	transform: translateY(-2px);
+    	box-shadow: var(--shadow);
+    }
+
+    .section-title {
+    	text-align: center;
+    	margin-bottom: 40px;
+    }
+
+    .section-title h2 {
+    	font-size: 2.5rem;
+    	color: var(--primary-color);
+    	/* 标题字体颜色改为红色 */
+    	position: relative;
+    	display: inline-block;
+    	padding-bottom: 10px;
+    }
+
+    .section-title h2::after {
+    	content: '';
+    	position: absolute;
+    	bottom: 0;
+    	left: 50%;
+    	transform: translateX(-50%);
+    	width: 80px;
+    	height: 3px;
+    	background-color: var(--primary-color);
+    }
+
+    /* 头部导航 */
+    header {
+    	background-color: var(--white);
+    	box-shadow: var(--shadow);
+    	position: fixed;
+    	width: 100%;
+    	top: 0;
+    	z-index: 1000;
+    	transition: all 0.3s ease;
+    }
+
+    .header-content {
+    	display: flex;
+    	justify-content: space-between;
+    	align-items: center;
+    	padding: 15px 0;
+    }
+
+    .logo {
+    	display: flex;
+    	align-items: center;
+    	gap: 15px;
+    	flex-shrink: 0;
+    }
+
+    .logo img {
+    	height: 50px;
+    	width: auto;
+    }
+
+    .logo h1 {
+    	font-size: 22px;
+    	color: var(--primary-color);
+    	margin: 0;
+    	white-space: nowrap;
+    }
+
+    nav ul {
+    	display: flex;
+    	list-style: none;
+    	align-items: center;
+    	gap: 30px;
+    }
+
+    nav ul li a {
+    	text-decoration: none;
+    	color: var(--text-color);
+    	font-weight: 500;
+    	transition: color 0.3s ease;
+    	position: relative;
+    	padding: 5px 0;
+    }
+
+    nav ul li a:hover {
+    	color: var(--primary-color);
+    }
+
+    nav ul li a::after {
+    	content: '';
+    	position: absolute;
+    	bottom: 0;
+    	left: 0;
+    	width: 0;
+    	height: 2px;
+    	background-color: var(--primary-color);
+    	transition: width 0.3s ease;
+    }
+
+    nav ul li a:hover::after {
+    	width: 100%;
+    }
+
+    /* 修改：返回首页按钮背景改为红色 */
+    nav ul li.fan .btn {
+    	background-color: var(--primary-color);
+    	padding: 8px 16px;
+    	font-size: 14px;
+    }
+
+    nav ul li.fan .btn:hover {
+    	background-color: #c40000;
+    }
+
+    /* 英雄区域 */
+    .hero {
+    	background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    		url('../img/2.jpg');
+    	background-size: cover;
+    	background-position: center;
+    	color: white;
+    	padding: 150px 0 100px;
+    	text-align: center;
+    	margin-top: 80px;
+    }
+
+    .hero-content h1 {
+    	font-size: 3rem;
+    	margin-bottom: 20px;
+    	color: white;
+    	/* 保持白色，与背景形成对比 */
+    }
+
+    .hero-content p {
+    	font-size: 1.3rem;
+    	margin-bottom: 30px;
+    	max-width: 700px;
+    	margin-left: auto;
+    	margin-right: auto;
+    }
+
+    /* 快速导航 - 改为三个板块 */
+    .quick-nav {
+    	padding: 60px 0;
+    	background-color: var(--light-gray);
+    }
+
+    .quick-nav-items {
+    	display: grid;
+    	grid-template-columns: repeat(3, 1fr);
+    	/* 改为三列 */
+    	gap: 30px;
+    }
+
+    .nav-item {
+    	background-color: white;
+    	padding: 30px 20px;
+    	border-radius: 8px;
+    	text-align: center;
+    	box-shadow: var(--shadow);
+    	transition: transform 0.3s ease;
+    }
+
+    .nav-item:hover {
+    	transform: translateY(-10px);
+    }
+
+    .nav-item i {
+    	font-size: 3rem;
+    	color: var(--primary-color);
+    	margin-bottom: 20px;
+    }
+
+    /* 修改：导航项标题改为红色 */
+    .nav-item h3 {
+    	font-size: 1.4rem;
+    	margin-bottom: 10px;
+    	color: var(--primary-color);
+    	/* 改为红色 */
+    }
+
+    /* 急救知识区域 */
+    .first-aid-knowledge {
+    	padding: 80px 0;
+    }
+
+    .knowledge-grid {
+    	display: grid;
+    	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    	gap: 30px;
+    }
+
+    .knowledge-card {
+    	background-color: white;
+    	border-radius: 8px;
+    	box-shadow: var(--shadow);
+    	overflow: hidden;
+    	transition: transform 0.3s ease;
+    }
+
+    .knowledge-card:hover {
+    	transform: translateY(-5px);
+    }
+
+    .knowledge-header {
+    	background-color: var(--primary-color);
+    	color: white;
+    	padding: 20px;
+    	display: flex;
+    	align-items: center;
+    	gap: 15px;
+    }
+
+    .knowledge-header i {
+    	font-size: 2rem;
+    }
+
+    .knowledge-header h3 {
+    	font-size: 1.5rem;
+    	margin: 0;
+    }
+
+    .knowledge-content {
+    	padding: 25px;
+    }
+
+    /* 修改：常见场景和处理方法标题改为红色 */
+    .knowledge-content h4 {
+    	color: var(--primary-color);
+    	/* 改为红色 */
+    	margin: 15px 0 10px;
+    }
+
+    .knowledge-content ul {
+    	padding-left: 20px;
+    	margin-bottom: 15px;
+    }
+
+    .knowledge-content li {
+    	margin-bottom: 5px;
+    }
+
+    /* 急救核心原则区域 */
+    .principles {
+    	padding: 80px 0;
+    	background-color: var(--light-gray);
+    }
+
+    .principles-grid {
+    	display: grid;
+    	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    	gap: 30px;
+    }
+
+    .principle-card {
+    	background-color: white;
+    	padding: 30px;
+    	border-radius: 8px;
+    	text-align: center;
+    	box-shadow: var(--shadow);
+    	transition: transform 0.3s ease;
+    }
+
+    .principle-card:hover {
+    	transform: translateY(-5px);
+    }
+
+    .principle-icon {
+    	font-size: 3rem;
+    	color: red;
+    	margin-bottom: 20px;
+    }
+
+    /* 修改：核心原则标题改为红色 */
+    .principle-card h3 {
+    	font-size: 1.4rem;
+    	margin-bottom: 15px;
+    	color: var(--primary-color);
+    	/* 改为红色 */
+    }
+
+    /* 安全第一区域 */
+    .safety {
+    	padding: 80px 0;
+    }
+
+    .safety-grid {
+    	display: grid;
+    	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    	gap: 30px;
+    }
+
+    .safety-card {
+    	background-color: white;
+    	padding: 30px;
+    	border-radius: 8px;
+    	text-align: center;
+    	box-shadow: var(--shadow);
+    	transition: transform 0.3s ease;
+    }
+
+    .safety-card:hover {
+    	transform: translateY(-5px);
+    }
+
+    .safety-icon {
+    	font-size: 3rem;
+    	color: var(--primary-color);
+    	margin-bottom: 20px;
+    }
+
+    /* 修改：安全第一区域标题改为红色 */
+    .safety-card h3 {
+    	font-size: 1.4rem;
+    	margin-bottom: 15px;
+    	color: var(--primary-color);
+    	/* 改为红色 */
+    }
+
+    /* 页脚 */
+    footer {
+    	background-color: #333;
+    	color: white;
+    	padding: 60px 0 20px;
+    }
+
+    .footer-content {
+    	display: grid;
+    	grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    	gap: 40px;
+    	margin-bottom: 40px;
+    }
+
+    .footer-section h3 {
+    	font-size: 1.3rem;
+    	margin-bottom: 20px;
+    	color: darkred;
+    }
+
+    .footer-section p,
+    .footer-section a {
+    	margin-bottom: 10px;
+    	display: block;
+    	color: #ccc;
+    	text-decoration: none;
+    	transition: color 0.3s ease;
+    }
+
+    .footer-section a:hover {
+    	color: var(--accent-color);
+    }
+
+    .social-links {
+    	display: flex;
+    	gap: 15px;
+    	margin-top: 15px;
+    }
+
+    .social-links a {
+    	font-size: 1.5rem;
+    }
+
+    .copyright {
+    	text-align: center;
+    	padding-top: 20px;
+    	border-top: 1px solid #555;
+    	color: #aaa;
+    }
+
+    /* 响应式设计 */
+    @media (max-width: 992px) {
+    	.quick-nav-items {
+    		grid-template-columns: repeat(2, 1fr);
+    	}
+    }
+
+    @media (max-width: 768px) {
+    	.header-content {
+    		flex-direction: column;
+    		gap: 15px;
+    	}
+
+    	nav ul {
+    		gap: 20px;
+    	}
+
+    	.hero {
+    		padding: 120px 0 80px;
+    		margin-top: 130px;
+    	}
+
+    	.hero-content h1 {
+    		font-size: 2.2rem;
+    	}
+
+    	.hero-content p {
+    		font-size: 1.1rem;
+    	}
+
+    	.quick-nav-items {
+    		grid-template-columns: 1fr;
+    	}
+
+    	.knowledge-grid {
+    		grid-template-columns: 1fr;
+    	}
+    }
+
+    @media (max-width: 480px) {
+    	nav ul {
+    		flex-direction: column;
+    		gap: 10px;
+    	}
+
+    	.hero-content h1 {
+    		font-size: 1.8rem;
+    	}
+    }

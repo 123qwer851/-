@@ -1,0 +1,300 @@
+ /* 基础样式 */
+ * {
+ 	margin: 0;
+ 	padding: 0;
+ 	box-sizing: border-box;
+ 	font-family: 'Microsoft YaHei', sans-serif;
+ }
+
+ body {
+ 	color: #333;
+ 	line-height: 1.6;
+ }
+
+ .container {
+ 	width: 90%;
+ 	max-width: 1200px;
+ 	margin: 0 auto;
+ }
+
+ /* 头部导航样式 */
+ header {
+ 	background-color: #fff;
+ 	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+ 	position: sticky;
+ 	top: 0;
+ 	z-index: 1000;
+ }
+
+ .header-content {
+ 	display: flex;
+ 	justify-content: space-between;
+ 	align-items: center;
+ 	padding: 15px 0;
+ }
+
+ .logo {
+ 	display: flex;
+ 	align-items: center;
+ 	gap: 15px;
+ 	flex-shrink: 0;
+ }
+
+ .logo img {
+ 	height: 50px;
+ 	width: auto;
+ }
+
+ .logo h1 {
+ 	font-size: 22px;
+ 	color: var(--primary-color);
+ 	margin: 0;
+ 	white-space: nowrap;
+ }
+
+ nav ul {
+ 	display: flex;
+ 	list-style: none;
+ }
+
+ nav ul li {
+ 	margin-left: 20px;
+ }
+
+ nav ul li a {
+ 	text-decoration: none;
+ 	color: #333;
+ 	font-weight: 500;
+ 	transition: color 0.3s;
+ }
+
+ nav ul li a:hover {
+ 	color: #c00;
+ }
+
+ /* 活动详情页样式 */
+ .activity-detail {
+ 	padding: 60px 0;
+ }
+
+ .activity-header {
+ 	text-align: center;
+ 	margin-bottom: 40px;
+ }
+
+ .activity-header h1 {
+ 	font-size: 36px;
+ 	color: #6aa84f;
+ 	margin-bottom: 15px;
+ }
+
+ .activity-meta {
+ 	display: flex;
+ 	justify-content: center;
+ 	gap: 30px;
+ 	margin-bottom: 20px;
+ }
+
+ .meta-item {
+ 	display: flex;
+ 	align-items: center;
+ 	gap: 8px;
+ 	color: #666;
+ }
+
+ .activity-hero {
+ 	width: 100%;
+ 	height: 400px;
+ 	background-color: #6aa84f;
+ 	margin-bottom: 40px;
+ 	border-radius: 8px;
+ 	display: flex;
+ 	align-items: center;
+ 	justify-content: center;
+ 	color: white;
+ 	font-size: 24px;
+ 	background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('../img/25.jpg');
+ 	background-size: cover;
+ 	background-position: center;
+ }
+
+ .activity-content {
+ 	display: grid;
+ 	grid-template-columns: 2fr 1fr;
+ 	gap: 40px;
+ }
+
+ .content-main {
+ 	background: white;
+ 	padding: 30px;
+ 	border-radius: 8px;
+ 	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+ }
+
+ .content-sidebar {
+ 	background: white;
+ 	padding: 30px;
+ 	border-radius: 8px;
+ 	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+ }
+
+ .section-title {
+ 	font-size: 24px;
+ 	color: #6aa84f;
+ 	margin-bottom: 20px;
+ 	padding-bottom: 10px;
+ 	border-bottom: 2px solid #f0f0f0;
+ }
+
+ .campaign-item {
+ 	margin-bottom: 30px;
+ }
+
+ .campaign-item h3 {
+ 	display: flex;
+ 	align-items: center;
+ 	gap: 10px;
+ 	margin-bottom: 10px;
+ 	color: #333;
+ }
+
+ .campaign-item p {
+ 	margin-bottom: 15px;
+ 	color: #555;
+ }
+
+ .campaign-item ul {
+ 	margin-left: 20px;
+ 	margin-bottom: 15px;
+ }
+
+ .campaign-item ul li {
+ 	margin-bottom: 8px;
+ }
+
+ .btn {
+ 	display: inline-block;
+ 	background-color: #6aa84f;
+ 	color: white;
+ 	padding: 10px 20px;
+ 	border-radius: 4px;
+ 	text-decoration: none;
+ 	font-weight: 500;
+ 	transition: background-color 0.3s;
+ }
+
+ .btn:hover {
+ 	background-color: #5a9740;
+ }
+
+ .info-box {
+ 	background-color: #f9f9f9;
+ 	padding: 20px;
+ 	border-radius: 8px;
+ 	margin-bottom: 20px;
+ }
+
+ .info-box h4 {
+ 	margin-bottom: 10px;
+ 	color: #6aa84f;
+ }
+
+ .gallery {
+ 	display: grid;
+ 	grid-template-columns: repeat(2, 1fr);
+ 	gap: 15px;
+ 	margin-top: 20px;
+ }
+
+ .gallery-item {
+ 	height: 150px;
+ 	background-color: #f0f0f0;
+ 	border-radius: 4px;
+ 	display: flex;
+ 	align-items: center;
+ 	justify-content: center;
+ 	color: #666;
+ 	background-size: cover;
+ 	background-position: center;
+ 	transition: transform 0.3s ease;
+ }
+
+ .gallery-item:hover {
+ 	transform: scale(1.03);
+ }
+
+ /* 页脚样式 */
+ footer {
+ 	background-color: #333;
+ 	color: #fff;
+ 	padding: 50px 0 20px;
+ }
+
+ .footer-content {
+ 	display: grid;
+ 	grid-template-columns: repeat(3, 1fr);
+ 	gap: 30px;
+ 	margin-bottom: 30px;
+ }
+
+ .footer-section h3 {
+ 	margin-bottom: 20px;
+ 	font-size: 18px;
+ 	color: #6aa84f;
+ }
+
+ .footer-section p,
+ .footer-section a {
+ 	margin-bottom: 10px;
+ 	color: #ccc;
+ 	text-decoration: none;
+ 	display: block;
+ 	transition: color 0.3s;
+ }
+
+ .footer-section a:hover {
+ 	color: #6aa84f;
+ }
+
+ .copyright {
+ 	text-align: center;
+ 	padding-top: 20px;
+ 	border-top: 1px solid #444;
+ 	color: #999;
+ }
+
+ /* 响应式设计 */
+ @media (max-width: 768px) {
+ 	.header-content {
+ 		flex-direction: column;
+ 		text-align: center;
+ 	}
+
+ 	.logo-container {
+ 		flex-direction: column;
+ 		margin-bottom: 15px;
+ 	}
+
+ 	.school-info {
+ 		margin-right: 0;
+ 		margin-bottom: 15px;
+ 		justify-content: center;
+ 	}
+
+ 	nav ul {
+ 		flex-wrap: wrap;
+ 		justify-content: center;
+ 	}
+
+ 	nav ul li {
+ 		margin: 5px 10px;
+ 	}
+
+ 	.activity-content {
+ 		grid-template-columns: 1fr;
+ 	}
+
+ 	.footer-content {
+ 		grid-template-columns: 1fr;
+ 	}
+ }

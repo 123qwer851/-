@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>加入红十字会志愿者 - 校园红十字会</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+	<link rel="stylesheet" href="css/biao.css" />
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="img/1.png" alt="红十字会标志">
+                    <h1>校园红十字会志愿服务</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#form">报名表单</a></li>
+                        <li><a href="#benefits">志愿者权益</a></li>
+                        <li><a href="change2.html" class="btn btn-outline">返回志愿服务</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 英雄区域 -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>加入红十字会志愿者</h1>
+                <p>用爱心点亮希望，用行动传递温暖。加入我们，成为红十字会志愿者，为社会贡献一份力量！</p>
+                <a href="#form" class="btn">立即报名</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 报名表单 -->
+    <section id="form" class="volunteer-form">
+        <div class="container">
+            <div class="section-title">
+                <h2>志愿者报名表</h2>
+                <p>请填写以下信息，我们会尽快与您联系</p>
+            </div>
+            <div class="form-container">
+                <form id="volunteerForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name" class="required">姓名</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="gender" class="required">性别</label>
+                            <select id="gender" name="gender" required>
+                                <option value="">请选择</option>
+                                <option value="male">男</option>
+                                <option value="female">女</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone" class="required">手机号码</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="required">电子邮箱</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="college">学院/专业</label>
+                            <input type="text" id="college" name="college">
+                        </div>
+                        <div class="form-group">
+                            <label for="studentId">学号</label>
+                            <input type="text" id="studentId" name="studentId">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="interest" class="required">感兴趣的志愿服务类型</label>
+                        <select id="interest" name="interest" required>
+                            <option value="">请选择</option>
+                            <option value="community">社区服务</option>
+                            <option value="health">健康宣传</option>
+                            <option value="environment">环境保护</option>
+                            <option value="blood">无偿献血</option>
+                            <option value="emergency">应急救护</option>
+                            <option value="other">其他</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="experience">志愿服务经验</label>
+                        <textarea id="experience" name="experience" rows="4" placeholder="请简要描述您之前的志愿服务经验（如无经验可不填）"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="skills">特长技能</label>
+                        <textarea id="skills" name="skills" rows="3" placeholder="请填写您的特长技能（如急救、外语、摄影、组织能力等）"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="availability" class="required">可服务时间</label>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="weekday" name="availability" value="weekday">
+                            <label for="weekday">工作日晚上</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="weekend" name="availability" value="weekend">
+                            <label for="weekend">周末</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="holiday" name="availability" value="holiday">
+                            <label for="holiday">节假日</label>
+                        </div>
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="flexible" name="availability" value="flexible">
+                            <label for="flexible">时间灵活</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="agree" name="agree" required>
+                            <label for="agree" class="required">我同意遵守红十字会志愿者章程和相关规定</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div class="checkbox-group">
+                            <input type="checkbox" id="privacy" name="privacy" required>
+                            <label for="privacy" class="required">我同意个人信息处理及隐私政策</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn submit-btn">提交申请</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 志愿者权益 -->
+    <section id="benefits" class="volunteer-benefits">
+        <div class="container">
+            <div class="section-title">
+                <h2>志愿者权益</h2>
+                <p>加入红十字会志愿者，您将享有以下权益</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>志愿服务证书</h3>
+                    <p>完成志愿服务后，可获得红十字会颁发的志愿服务证书，记录您的贡献</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>专业培训</h3>
+                    <p>提供急救、心理援助、活动组织等专业培训，提升个人能力</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>团队建设</h3>
+                    <p>参与团队建设活动，结交志同道合的朋友，拓展社交圈</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>社会实践</h3>
+                    <p>丰富的社会实践经历，为个人发展和未来就业增添亮点</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>校园红十字会志愿服务队致力于组织<br />各类公益活动，用行动传递温暖，用<br />爱心服务社会。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>快速链接</h3>
+                    <a href="#form">报名表单</a>
+                    <a href="#benefits">志愿者权益</a>
+                    <a href="volunteer.html">返回志愿服务</a>
+                </div>
+                <div class="footer-section">
+                    <h3>联系我们</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> 学生活动中心三楼</p>
+                    <p><i class="fas fa-phone"></i> 0123-456789</p>
+                    <p><i class="fas fa-envelope"></i> volunteer@school.edu</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 校园红十字会志愿服务队 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 表单提交处理
+        document.getElementById('volunteerForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // 简单的表单验证
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const email = document.getElementById('email').value;
+            const interest = document.getElementById('interest').value;
+            const agree = document.getElementById('agree').checked;
+            const privacy = document.getElementById('privacy').checked;
+            
+            if (!name || !phone || !email || !interest || !agree || !privacy) {
+                alert('请填写所有必填字段并同意相关条款');
+                return;
+            }
+            
+            // 模拟表单提交
+            alert('感谢您的申请！我们将在3个工作日内与您联系。');
+            document.getElementById('volunteerForm').reset();
+        });
+
+        // 头部滚动效果
+        window.addEventListener('scroll', function() {
+            const header = document.getElementById('header');
+            if (window.scrollY > 50) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        });
+
+        // 平滑滚动到锚点
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
